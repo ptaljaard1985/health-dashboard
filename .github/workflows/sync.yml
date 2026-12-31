@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: '0 */12 * * *'  # Every 12 hours UTC (02:00 and 14:00 SAST)
   workflow_dispatch:  # Manual trigger from Actions tab
+    inputs:
+      days:
+        description: 'How many days back to look in Garmin'
+        default: '45'
 
 jobs:
   sync:
@@ -26,6 +30,7 @@ jobs:
           GARMIN_EMAIL: ${{ secrets.GARMIN_EMAIL }}
           GARMIN_PASSWORD: ${{ secrets.GARMIN_PASSWORD }}
           GARMIN_TOKENS: ${{ secrets.GARMIN_TOKENS }}
+          DAYS_TO_SYNC: ${{ inputs.days || '45' }}  # Watch uploads can arrive late
         run: python garmin_notion_sync.py
 
       - name: Generate dashboard
