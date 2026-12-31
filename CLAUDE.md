@@ -48,7 +48,7 @@ Personal health tracking dashboard for **Pierre Taljaard**. Syncs exercise and w
 
 7. **Dates stored as `YYYY-MM-DD` text strings.** Not Unix timestamps, not datetime objects in the DB.
 
-8. **Activity types are a fixed set.** Garmin types map to a controlled vocabulary: Run, Trail Run, Walk, Hike, Indoor Cycle, Kettlebells, Tennis, Padel, Golf. The mapping lives in `GARMIN_TO_TYPE` in `garmin_notion_sync.py`.
+8. **Activity types are a fixed set.** Garmin types map to a controlled vocabulary: Run, Trail Run, Walk, Hike, Indoor Cycle, Cardio, Kettlebells, Tennis, Padel, Golf. The mapping lives in `GARMIN_TO_TYPE` in `garmin_notion_sync.py`.
 
 ---
 

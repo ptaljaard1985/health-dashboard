@@ -70,7 +70,7 @@ GARMIN_TO_TYPE = {
 
     # Strength
     'strength_training': 'Kettlebells',
-    'cardio': 'Kettlebells',  # Often used for KB workouts
+    'cardio': 'Cardio',  # Was 'Kettlebells' until 31 December 2026; older rows keep that type
 
     # Racquet Sports
     'tennis': 'Tennis',
